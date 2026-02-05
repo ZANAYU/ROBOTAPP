@@ -1,0 +1,16 @@
+{
+  "task_id": "demo-pick-and-place",
+  "map": { "width": 6, "height": 6 },
+  "start": { "x": 0, "y": 0, "heading": "E" },
+  "inventory_capacity": 2,
+  "steps": [
+    { "action": "SAY", "message": "Starting task" },
+    { "action": "MOVE", "x": 2, "y": 1 },
+    { "action": "PICK", "item": "box_A" },
+    { "action": "TURN", "direction": "RIGHT" },
+    { "action": "MOVE", "x": 4, "y": 1 },
+    { "action": "WAIT", "seconds": 0.2 },
+    { "action": "PLACE", "item": "box_A" },
+    { "action": "SAY", "message": "Done" }
+  ]
+}

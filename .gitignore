@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual env
+.venv/
+
+# Logs / runtime output
+logs/
+*.jsonl
+
+# OS / editor
+.DS_Store
+.vscode/
+
+# Tests
+.pytest_cache/
+.coverage
+htmlcov/

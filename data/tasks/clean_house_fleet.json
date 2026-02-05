@@ -1,0 +1,23 @@
+{
+  "task_id": "clean-house-fleet-demo",
+  "map": { "width": 10, "height": 10 },
+  "start": { "x": 0, "y": 0, "heading": "E" },
+  "inventory_capacity": 2,
+  "steps": [
+    { "action": "SAY", "message": "Starting house cleaning (fleet logging enabled)" },
+
+    { "action": "MOVE", "x": 2, "y": 1 },
+    { "action": "CLEAN_ROOM", "area_id": "living_room", "mode": "VACUUM", "intensity": 4 },
+
+    { "action": "MOVE", "x": 3, "y": 2 },
+    { "action": "CLEAN", "area_id": "kitchen_tile", "mode": "MOP", "intensity": 5 },
+
+    { "action": "MOVE", "x": 4, "y": 2 },
+    { "action": "CLEAN", "area_id": "dining_table", "mode": "WIPE", "intensity": 3 },
+
+    { "action": "MOVE", "x": 6, "y": 3 },
+    { "action": "WAIT", "seconds": 0.2 },
+
+    { "action": "SAY", "message": "Cleaning complete" }
+  ]
+}

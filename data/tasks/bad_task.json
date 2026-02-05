@@ -1,0 +1,9 @@
+{
+  "task_id": "bad-example",
+  "map": { "width": 3, "height": 3 },
+  "start": { "x": 0, "y": 0, "heading": "N" },
+  "inventory_capacity": 1,
+  "steps": [
+    { "action": "MOVE", "x": 5, "y": 5 }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "task_id": "clean-house-demo",
+  "map": { "width": 8, "height": 8 },
+  "start": { "x": 0, "y": 0, "heading": "E" },
+  "inventory_capacity": 2,
+  "steps": [
+    { "action": "SAY", "message": "Starting house cleaning" },
+
+    { "action": "MOVE", "x": 1, "y": 1 },
+    { "action": "CLEAN_ROOM", "area_id": "living_room", "mode": "VACUUM", "intensity": 4 },
+
+    { "action": "MOVE", "x": 2, "y": 2 },
+    { "action": "CLEAN", "area_id": "kitchen_tile", "mode": "MOP", "intensity": 5 },
+
+    { "action": "MOVE", "x": 3, "y": 1 },
+    { "action": "CLEAN", "area_id": "dining_table", "mode": "WIPE", "intensity": 3 },
+
+    { "action": "SAY", "message": "Cleaning done" }
+  ]
+}
